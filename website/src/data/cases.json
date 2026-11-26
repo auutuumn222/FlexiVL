@@ -1,0 +1,678 @@
+[
+  {
+    "id": "s01",
+    "title": "植物细胞结构",
+    "task": "scienceqa",
+    "fallback_example": false,
+    "image": "images/cases/s01.png",
+    "question": "Which type of cell does this biology diagram depict?\n\nOptions:\nA. Animal cell\nB. Plant cell\nC. Bacterial cell\nAnswer with the option letter only.",
+    "answers": [
+      "B"
+    ],
+    "options": [
+      "Animal cell",
+      "Plant cell",
+      "Bacterial cell"
+    ],
+    "source": {
+      "name": "Wikimedia Commons",
+      "title": "File:Plant cell structure no text.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Plant_cell_structure_no_text.png",
+      "credit": "LadyofHats",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Plant_cell_structure_no_text.png",
+      "transform": "源文件"
+    },
+    "route": {
+      "task": "scienceqa",
+      "reason": "近似示例「图中哪个器官负责把血液输送到身体其他部位？」，余弦均值 0.499，排序差 0.127，视觉结构线索较弱，含多项选项结构",
+      "seconds": 0.01800839999850723,
+      "scores": {
+        "scienceqa": 0.5589812118208873,
+        "chartqa": 0.4095973676902643,
+        "textvqa": 0.35108352464322384,
+        "other": 0.4321449985079333
+      },
+      "similarities": {
+        "scienceqa": 0.49898121182088734,
+        "chartqa": 0.4095973676902643,
+        "textvqa": 0.35108352464322384,
+        "other": 0.4321449985079333
+      },
+      "margin": 0.12683621331295403
+    },
+    "fallback": false,
+    "predictions": {
+      "base": {
+        "answer": "B. Plant cell",
+        "correct": true,
+        "adapter": null,
+        "seconds": 0.6154123000014806,
+        "peak_allocated_mib": 1668.26318359375,
+        "peak_reserved_mib": 1862.0
+      },
+      "auto": {
+        "answer": "B",
+        "correct": true,
+        "adapter": "scienceqa",
+        "seconds": 1.7845171000008122,
+        "peak_allocated_mib": 1667.63037109375,
+        "peak_reserved_mib": 1862.0
+      },
+      "task_adapter": {
+        "answer": "B",
+        "correct": true,
+        "adapter": "scienceqa",
+        "seconds": 1.7845171000008122,
+        "peak_allocated_mib": 1667.63037109375,
+        "peak_reserved_mib": 1862.0
+      }
+    }
+  },
+  {
+    "id": "s02",
+    "title": "水循环示意图",
+    "task": "scienceqa",
+    "fallback_example": false,
+    "image": "images/cases/s02.jpg",
+    "question": "Which natural cycle is shown by the arrows between the ocean, clouds and land?\n\nOptions:\nA. The carbon cycle\nB. The rock cycle\nC. The water cycle\nAnswer with the option letter only.",
+    "answers": [
+      "C"
+    ],
+    "options": [
+      "The carbon cycle",
+      "The rock cycle",
+      "The water cycle"
+    ],
+    "source": {
+      "name": "Wikimedia Commons",
+      "title": "File:Watercycle-notext.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Watercycle-notext.jpg",
+      "credit": "United States Geological Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Watercycle-notext.jpg",
+      "transform": "Wikimedia 官方栅格预览"
+    },
+    "route": {
+      "task": "scienceqa",
+      "reason": "近似示例「请选择符合物理规律的那个示意图，说明浮力对物体的作用。」，余弦均值 0.364，排序差 0.035，视觉结构线索较弱，含多项选项结构",
+      "seconds": 0.010215300000709249,
+      "scores": {
+        "scienceqa": 0.42395140483289334,
+        "chartqa": 0.3886127567966822,
+        "textvqa": 0.22902191931157845,
+        "other": 0.2993229326614017
+      },
+      "similarities": {
+        "scienceqa": 0.36395140483289334,
+        "chartqa": 0.3886127567966822,
+        "textvqa": 0.22902191931157845,
+        "other": 0.2993229326614017
+      },
+      "margin": 0.03533864803621112
+    },
+    "fallback": false,
+    "predictions": {
+      "base": {
+        "answer": "C. The water cycle",
+        "correct": true,
+        "adapter": null,
+        "seconds": 0.8816857999991043,
+        "peak_allocated_mib": 1668.77294921875,
+        "peak_reserved_mib": 1862.0
+      },
+      "auto": {
+        "answer": "C",
+        "correct": true,
+        "adapter": "scienceqa",
+        "seconds": 0.568055199997616,
+        "peak_allocated_mib": 1668.25732421875,
+        "peak_reserved_mib": 1862.0
+      },
+      "task_adapter": {
+        "answer": "C",
+        "correct": true,
+        "adapter": "scienceqa",
+        "seconds": 0.568055199997616,
+        "peak_allocated_mib": 1668.25732421875,
+        "peak_reserved_mib": 1862.0
+      }
+    }
+  },
+  {
+    "id": "s06",
+    "title": "土星与行星环",
+    "task": "scienceqa",
+    "fallback_example": false,
+    "image": "images/cases/s06.jpg",
+    "question": "Which planet is shown with the prominent ring system in this image?\n\nOptions:\nA. Saturn\nB. Earth\nC. Mars\nAnswer with the option letter only.",
+    "answers": [
+      "A"
+    ],
+    "options": [
+      "Saturn",
+      "Earth",
+      "Mars"
+    ],
+    "source": {
+      "name": "Wikimedia Commons",
+      "title": "File:Saturn during Equinox.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg",
+      "credit": "NASA / JPL / Space Science Institute",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg",
+      "transform": "源文件；网站预览保留构图并按比例压缩"
+    },
+    "route": {
+      "task": "scienceqa",
+      "reason": "近似示例「比较示意图中的两种物质状态，哪一项描述符合粒子模型？」，余弦均值 0.356，排序差 0.083，视觉结构线索较弱，含多项选项结构",
+      "seconds": 0.06575529999827268,
+      "scores": {
+        "scienceqa": 0.4163966912984127,
+        "chartqa": 0.32503053590020065,
+        "textvqa": 0.32834147718233425,
+        "other": 0.33355576922425234
+      },
+      "similarities": {
+        "scienceqa": 0.3563966912984127,
+        "chartqa": 0.32503053590020065,
+        "textvqa": 0.32834147718233425,
+        "other": 0.33355576922425234
+      },
+      "margin": 0.08284092207416038
+    },
+    "fallback": false,
+    "predictions": {
+      "base": {
+        "answer": "A. Saturn",
+        "correct": true,
+        "adapter": null,
+        "seconds": 0.6710249999996449,
+        "peak_allocated_mib": 1666.82080078125,
+        "peak_reserved_mib": 1862.0
+      },
+      "auto": {
+        "answer": "A",
+        "correct": true,
+        "adapter": "scienceqa",
+        "seconds": 0.7400110999988101,
+        "peak_allocated_mib": 1665.97705078125,
+        "peak_reserved_mib": 1862.0
+      },
+      "task_adapter": {
+        "answer": "A",
+        "correct": true,
+        "adapter": "scienceqa",
+        "seconds": 0.7400110999988101,
+        "peak_allocated_mib": 1665.97705078125,
+        "peak_reserved_mib": 1862.0
+      }
+    }
+  },
+  {
+    "id": "c01",
+    "title": "全球预期寿命",
+    "task": "chartqa",
+    "fallback_example": false,
+    "image": "images/cases/c01.png",
+    "question": "In this world life expectancy line chart, in which year is the value higher, 1990 or 2020? Give a short answer.",
+    "answers": [
+      "2020"
+    ],
+    "options": null,
+    "source": {
+      "name": "Our World in Data",
+      "title": "Life expectancy",
+      "url": "https://ourworldindata.org/grapher/life-expectancy?tab=chart&country=OWID_WRL&time=1990..2020",
+      "credit": "Riley (2005); Zijdeman et al. (2015); HMD (2025); UN WPP (2024)",
+      "license": "CC BY 4.0（OWID 制作的图表）",
+      "license_url": "https://ourworldindata.org/faqs#how-is-your-work-copyrighted",
+      "transform": "OWID 发布的图表 PNG，按指定国家及年份导出"
+    },
+    "route": {
+      "task": "chartqa",
+      "reason": "近似示例「In which year did the two curves cross on the line chart?」，余弦均值 0.509，排序差 0.290，亮底且颜色集中",
+      "seconds": 0.015143299999181181,
+      "scores": {
+        "scienceqa": 0.17505270329053993,
+        "chartqa": 0.5235858182788339,
+        "textvqa": 0.23393957375923227,
+        "other": 0.2307320773388839
+      },
+      "similarities": {
+        "scienceqa": 0.17505270329053993,
+        "chartqa": 0.5085858182788339,
+        "textvqa": 0.23393957375923227,
+        "other": 0.2307320773388839
+      },
+      "margin": 0.28964624451960164
+    },
+    "fallback": false,
+    "predictions": {
+      "base": {
+        "answer": "2020",
+        "correct": true,
+        "adapter": null,
+        "seconds": 0.6808882000004814,
+        "peak_allocated_mib": 1667.51806640625,
+        "peak_reserved_mib": 1862.0
+      },
+      "auto": {
+        "answer": "2020",
+        "correct": true,
+        "adapter": "chartqa",
+        "seconds": 1.1892742000018188,
+        "peak_allocated_mib": 1666.76806640625,
+        "peak_reserved_mib": 1862.0
+      },
+      "task_adapter": {
+        "answer": "2020",
+        "correct": true,
+        "adapter": "chartqa",
+        "seconds": 1.1892742000018188,
+        "peak_allocated_mib": 1666.76806640625,
+        "peak_reserved_mib": 1862.0
+      }
+    }
+  },
+  {
+    "id": "c02",
+    "title": "全球儿童死亡率",
+    "task": "chartqa",
+    "fallback_example": false,
+    "image": "images/cases/c02.png",
+    "question": "根据这张全球儿童死亡率折线图，1990 年和 2020 年相比，哪一年的死亡率更高？只回答年份。 Give a short answer.",
+    "answers": [
+      "1990"
+    ],
+    "options": null,
+    "source": {
+      "name": "Our World in Data",
+      "title": "Child mortality rate",
+      "url": "https://ourworldindata.org/grapher/child-mortality?tab=chart&country=OWID_WRL&time=1990..2020",
+      "credit": "Gapminder (2015); UN Inter-agency Group for Child Mortality Estimation (2025)",
+      "license": "CC BY 4.0（OWID 制作的图表）",
+      "license_url": "https://ourworldindata.org/faqs#how-is-your-work-copyrighted",
+      "transform": "OWID 发布的图表 PNG，按指定国家及年份导出"
+    },
+    "route": {
+      "task": "chartqa",
+      "reason": "近似示例「比较各季度的数据，哪个季度的增幅最大？」，余弦均值 0.403，排序差 0.215，亮底且颜色集中",
+      "seconds": 0.013582600000518141,
+      "scores": {
+        "scienceqa": 0.18731447684207422,
+        "chartqa": 0.4180659401163123,
+        "textvqa": 0.14465735140869626,
+        "other": 0.202609582966829
+      },
+      "similarities": {
+        "scienceqa": 0.18731447684207422,
+        "chartqa": 0.4030659401163123,
+        "textvqa": 0.14465735140869626,
+        "other": 0.202609582966829
+      },
+      "margin": 0.21545635714948333
+    },
+    "fallback": false,
+    "predictions": {
+      "base": {
+        "answer": "1990",
+        "correct": true,
+        "adapter": null,
+        "seconds": 0.5794314000013401,
+        "peak_allocated_mib": 1668.77294921875,
+        "peak_reserved_mib": 1862.0
+      },
+      "auto": {
+        "answer": "1990",
+        "correct": true,
+        "adapter": "chartqa",
+        "seconds": 0.9739765000012994,
+        "peak_allocated_mib": 1668.25732421875,
+        "peak_reserved_mib": 1862.0
+      },
+      "task_adapter": {
+        "answer": "1990",
+        "correct": true,
+        "adapter": "chartqa",
+        "seconds": 0.9739765000012994,
+        "peak_allocated_mib": 1668.25732421875,
+        "peak_reserved_mib": 1862.0
+      }
+    }
+  },
+  {
+    "id": "c07",
+    "title": "温度异常读数",
+    "task": "chartqa",
+    "fallback_example": false,
+    "image": "images/cases/c07.png",
+    "question": "What is China's 2022 temperature anomaly in this bar chart, to the nearest tenth of a degree Celsius? Give only the number. Give a short answer.",
+    "answers": [
+      "0.6"
+    ],
+    "options": null,
+    "source": {
+      "name": "Our World in Data",
+      "title": "Annual temperature anomalies",
+      "url": "https://ourworldindata.org/grapher/annual-temperature-anomalies?tab=chart&country=USA~CHN~IND&time=2022",
+      "credit": "Contains modified Copernicus Climate Change Service information (2026)",
+      "license": "CC BY 4.0（OWID 制作的图表）",
+      "license_url": "https://ourworldindata.org/faqs#how-is-your-work-copyrighted",
+      "transform": "OWID 发布的图表 PNG，按指定国家及年份导出"
+    },
+    "route": {
+      "task": "chartqa",
+      "reason": "近似示例「图表右侧两根柱子的数值之和是多少？」，余弦均值 0.356，排序差 0.069，亮底且颜色集中",
+      "seconds": 0.01102800000080606,
+      "scores": {
+        "scienceqa": 0.3006447959987795,
+        "chartqa": 0.37137105912215135,
+        "textvqa": 0.2861154530707117,
+        "other": 0.30223372329735565
+      },
+      "similarities": {
+        "scienceqa": 0.3006447959987795,
+        "chartqa": 0.35637105912215133,
+        "textvqa": 0.2861154530707117,
+        "other": 0.30223372329735565
+      },
+      "margin": 0.0691373358247957
+    },
+    "fallback": false,
+    "predictions": {
+      "base": {
+        "answer": "0.6",
+        "correct": true,
+        "adapter": null,
+        "seconds": 0.5080835000007937,
+        "peak_allocated_mib": 1667.76904296875,
+        "peak_reserved_mib": 1862.0
+      },
+      "auto": {
+        "answer": "0.7",
+        "correct": false,
+        "adapter": "chartqa",
+        "seconds": 0.7440537000002223,
+        "peak_allocated_mib": 1667.06591796875,
+        "peak_reserved_mib": 1862.0
+      },
+      "task_adapter": {
+        "answer": "0.7",
+        "correct": false,
+        "adapter": "chartqa",
+        "seconds": 0.7440537000002223,
+        "peak_allocated_mib": 1667.06591796875,
+        "peak_reserved_mib": 1862.0
+      }
+    }
+  },
+  {
+    "id": "t01",
+    "title": "道路 STOP 标志",
+    "task": "textvqa",
+    "fallback_example": false,
+    "image": "images/cases/t01.jpg",
+    "question": "What single word is printed on the red octagonal road sign? Answer with the visible text only.",
+    "answers": [
+      "STOP"
+    ],
+    "options": null,
+    "source": {
+      "name": "Wikimedia Commons",
+      "title": "File:STOP sign.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:STOP_sign.jpg",
+      "credit": "Bidgee",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "transform": "源文件；网站预览保留构图并按比例压缩"
+    },
+    "route": {
+      "task": "textvqa",
+      "reason": "近似示例「Which letters are visible on the license plate?」，余弦均值 0.579，排序差 0.238，视觉结构线索较弱",
+      "seconds": 0.012277000001631677,
+      "scores": {
+        "scienceqa": 0.2957443305294331,
+        "chartqa": 0.3413620733466661,
+        "textvqa": 0.5791668446747288,
+        "other": 0.3089222494085642
+      },
+      "similarities": {
+        "scienceqa": 0.2957443305294331,
+        "chartqa": 0.3413620733466661,
+        "textvqa": 0.5791668446747288,
+        "other": 0.3089222494085642
+      },
+      "margin": 0.23780477132806271
+    },
+    "fallback": false,
+    "predictions": {
+      "base": {
+        "answer": "STOP",
+        "correct": true,
+        "adapter": null,
+        "seconds": 0.3135541999981797,
+        "peak_allocated_mib": 1663.515625,
+        "peak_reserved_mib": 1862.0
+      },
+      "auto": {
+        "answer": "stop",
+        "correct": true,
+        "adapter": "textvqa",
+        "seconds": 0.4346095000000787,
+        "peak_allocated_mib": 1663.515625,
+        "peak_reserved_mib": 1862.0
+      },
+      "task_adapter": {
+        "answer": "stop",
+        "correct": true,
+        "adapter": "textvqa",
+        "seconds": 0.4346095000000787,
+        "peak_allocated_mib": 1663.515625,
+        "peak_reserved_mib": 1862.0
+      }
+    }
+  },
+  {
+    "id": "t04",
+    "title": "禁烟告示牌",
+    "task": "textvqa",
+    "fallback_example": false,
+    "image": "images/cases/t04.jpg",
+    "question": "On the notice, what two words appear between ‘This is a’ and ‘area’? Answer with the visible text only.",
+    "answers": [
+      "NO SMOKING"
+    ],
+    "options": null,
+    "source": {
+      "name": "Wikimedia Commons",
+      "title": "File:No smoking sign @ Canary Wharf.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:No_smoking_sign_@_Canary_Wharf.jpg",
+      "credit": "Senseiich",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "transform": "Wikimedia 官方栅格预览"
+    },
+    "route": {
+      "task": null,
+      "reason": "近似示例「What does the first word on the poster say?」，余弦均值 0.407，排序差 0.002，视觉结构线索较弱，相似度不足、候选接近或更像通用提问，使用基础模型。",
+      "seconds": 0.013632300000608666,
+      "scores": {
+        "scienceqa": 0.32984804418205266,
+        "chartqa": 0.3575418909582831,
+        "textvqa": 0.4065655388640585,
+        "other": 0.404543707582491
+      },
+      "similarities": {
+        "scienceqa": 0.32984804418205266,
+        "chartqa": 0.3575418909582831,
+        "textvqa": 0.4065655388640585,
+        "other": 0.404543707582491
+      },
+      "margin": 0.002021831281567521
+    },
+    "fallback": true,
+    "predictions": {
+      "base": {
+        "answer": "no smoking",
+        "correct": true,
+        "adapter": null,
+        "seconds": 0.490012399997795,
+        "peak_allocated_mib": 1666.64013671875,
+        "peak_reserved_mib": 1862.0
+      },
+      "auto": {
+        "answer": "no smoking",
+        "correct": true,
+        "adapter": null,
+        "seconds": 1.1968252999977267,
+        "peak_allocated_mib": 1666.64013671875,
+        "peak_reserved_mib": 1862.0
+      },
+      "task_adapter": {
+        "answer": "no",
+        "correct": false,
+        "adapter": "textvqa",
+        "seconds": 0.6974625000002561,
+        "peak_allocated_mib": 1665.72607421875,
+        "peak_reserved_mib": 1862.0
+      }
+    }
+  },
+  {
+    "id": "t17",
+    "title": "公交站文字",
+    "task": "textvqa",
+    "fallback_example": false,
+    "image": "images/cases/t17.jpg",
+    "question": "What two words in capital letters are printed to the right of the circular symbol?",
+    "answers": [
+      "RED ROUTE"
+    ],
+    "options": null,
+    "source": {
+      "name": "Wikimedia Commons",
+      "title": "File:Red-Route-Bus-Stop-Sign.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Red-Route-Bus-Stop-Sign.jpg",
+      "credit": "Spsmiler",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Red-Route-Bus-Stop-Sign.jpg",
+      "transform": "Wikimedia 官方栅格预览"
+    },
+    "route": {
+      "task": "textvqa",
+      "reason": "近似示例「请读出照片中门牌上写着的文字。」，余弦均值 0.482，排序差 0.067，视觉结构线索较弱",
+      "seconds": 0.015911700000287965,
+      "scores": {
+        "scienceqa": 0.3226985964879964,
+        "chartqa": 0.41450514183049286,
+        "textvqa": 0.48170033918307276,
+        "other": 0.27627897290709935
+      },
+      "similarities": {
+        "scienceqa": 0.3226985964879964,
+        "chartqa": 0.41450514183049286,
+        "textvqa": 0.48170033918307276,
+        "other": 0.27627897290709935
+      },
+      "margin": 0.0671951973525799
+    },
+    "fallback": false,
+    "predictions": {
+      "base": {
+        "answer": "Based on the image provided, the two words printed in capital letters to the right of the circular symbol are:\n\n- RED\n- ROUTE",
+        "correct": false,
+        "adapter": null,
+        "seconds": 7.391822800000227,
+        "peak_allocated_mib": 1664.236328125,
+        "peak_reserved_mib": 1862.0
+      },
+      "auto": {
+        "answer": "RED ROUTE",
+        "correct": true,
+        "adapter": "textvqa",
+        "seconds": 1.6775569999990694,
+        "peak_allocated_mib": 1664.236328125,
+        "peak_reserved_mib": 1862.0
+      },
+      "task_adapter": {
+        "answer": "RED ROUTE",
+        "correct": true,
+        "adapter": "textvqa",
+        "seconds": 1.6775569999990694,
+        "peak_allocated_mib": 1664.236328125,
+        "peak_reserved_mib": 1862.0
+      }
+    }
+  },
+  {
+    "id": "s04",
+    "title": "日全食回退案例",
+    "task": "scienceqa",
+    "fallback_example": true,
+    "image": "images/cases/s04.jpg",
+    "question": "Which object covers the bright solar disk in this solar-eclipse photograph?\n\nOptions:\nA. A planet\nB. The Moon\nC. A cloud\nAnswer with the option letter only.",
+    "answers": [
+      "B"
+    ],
+    "options": [
+      "A planet",
+      "The Moon",
+      "A cloud"
+    ],
+    "source": {
+      "name": "Wikimedia Commons",
+      "title": "File:Solar eclipse 1999 4.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_1999_4.jpg",
+      "credit": "Luc Viatour",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "transform": "源文件；网站预览保留构图并按比例压缩"
+    },
+    "route": {
+      "task": null,
+      "reason": "近似示例「Which colors are present in this scene?」，余弦均值 0.406，排序差 0.039，视觉结构线索较弱，含多项选项结构，相似度不足、候选接近或更像通用提问，使用基础模型。",
+      "seconds": 0.0507608000007167,
+      "scores": {
+        "scienceqa": 0.3661639922379095,
+        "chartqa": 0.33264385478845065,
+        "textvqa": 0.3507303517659898,
+        "other": 0.4055075371213553
+      },
+      "similarities": {
+        "scienceqa": 0.3061639922379095,
+        "chartqa": 0.33264385478845065,
+        "textvqa": 0.3507303517659898,
+        "other": 0.4055075371213553
+      },
+      "margin": 0.03934354488344577
+    },
+    "fallback": true,
+    "predictions": {
+      "base": {
+        "answer": "B. The Moon",
+        "correct": true,
+        "adapter": null,
+        "seconds": 0.7756880000015371,
+        "peak_allocated_mib": 1668.80419921875,
+        "peak_reserved_mib": 1862.0
+      },
+      "auto": {
+        "answer": "B. The Moon",
+        "correct": true,
+        "adapter": null,
+        "seconds": 0.8192345999996178,
+        "peak_allocated_mib": 1668.80419921875,
+        "peak_reserved_mib": 1862.0
+      },
+      "task_adapter": {
+        "answer": "B",
+        "correct": true,
+        "adapter": "scienceqa",
+        "seconds": 0.643806100000802,
+        "peak_allocated_mib": 1668.26513671875,
+        "peak_reserved_mib": 1862.0
+      }
+    }
+  }
+]

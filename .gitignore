@@ -6,6 +6,9 @@
 /.tools*/
 /.model-download/
 /.gradio/
+node_modules/
+/website/dist/
+*.tsbuildinfo
 __pycache__/
 *.py[cod]
 .pytest_cache/

@@ -1,6 +1,6 @@
 # FlexiVL 复现实验命令
 
-以下为 Windows PowerShell 命令，从项目根目录运行。先按 [README](../README_zh.md) 安装依赖和获取模型。GPU 训练和命令行推理前关闭本项目的 Gradio 服务。首次复现可使用干净工作目录，正式权重目录存在时脚本会保护现有文件，部分实验命令会重写同名结果报告。
+以下为 Windows PowerShell 命令，从项目根目录运行。先按 [README](../README.md) 安装依赖和获取模型。GPU 训练和命令行推理前关闭本项目的 Gradio 服务。首次复现可使用干净工作目录，正式权重目录存在时脚本会保护现有文件，部分实验命令会重写同名结果报告。
 
 ```powershell
 $projectPython = '.\.venv\Scripts\python.exe'

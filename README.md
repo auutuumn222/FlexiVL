@@ -2,6 +2,10 @@
 
 **轻量化多模态增量任务适配与智能路由系统**
 
+**[访问 FlexiVL 官网](https://flexivl.vercel.app/)** · [GitHub Pages 镜像](https://auutuumn222.github.io/FlexiVL/)
+
+官网可直接体验 10 个图文问答历史案例，查看智能路由、增量适配和交互式实验图表。实时问答需要连接正在运行的 Gradio 服务。
+
 FlexiVL 是一个本地智能图文学习助手。上传图片并输入问题后，可以让系统自动选择 ScienceQA、ChartQA 或 TextVQA 的 LoRA Adapter，也可以手动切换模型模式。页面显示真实回答、路由依据、实际使用的 Adapter、耗时和显存。
 
 [项目技术报告](docs/project_report.md) · [实验复现手册](docs/reproduction.md) · [答辩大纲](docs/defense_outline.md)

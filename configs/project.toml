@@ -1,0 +1,97 @@
+[paths]
+model = "models/qwen3-vl-2b"
+datasets = "datasets"
+results = "results"
+
+[model]
+id = "Qwen/Qwen3-VL-2B-Instruct"
+revision = "master"
+weight_bytes = 4255140312
+weight_sha256 = "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0"
+
+[inference]
+min_visual_tokens = 4
+max_visual_tokens = 128
+max_new_tokens = 48
+max_question_tokens = 256
+retry_visual_tokens = 64
+retry_new_tokens = 24
+
+[qlora_smoke]
+sft = "datasets/scienceqa/phase2-sft.jsonl"
+adapter_root = "adapters/scienceqa"
+run_name = "phase2-smoke"
+samples = 4
+rank = 8
+max_visual_tokens = 64
+max_sequence_tokens = 160
+max_answer_tokens = 16
+learning_rate = 0.0002
+seed = 42
+
+[datasets.scienceqa]
+modelscope = "AI-ModelScope/ScienceQA"
+huggingface = "lmms-lab/ScienceQA-IMG"
+
+[scienceqa_training]
+directory = "datasets/scienceqa/phase22"
+adapter = "adapters/scienceqa/phase22"
+max_visual_tokens = 64
+max_sequence_tokens = 224
+max_answer_tokens = 4
+max_new_tokens = 4
+train_samples = 500
+validation_samples = 120
+pilot_samples = 100
+gradient_accumulation = 4
+learning_rate = 0.0001
+seed = 42
+
+[datasets.chartqa]
+modelscope = "lmms-lab/ChartQA"
+huggingface = "HuggingFaceM4/ChartQA"
+
+[datasets.textvqa]
+modelscope = "vllm-ascend/textvqa-lite"
+huggingface = "facebook/textvqa"
+parquet_mirror = "lmms-lab-encoder/textvqa"
+
+[open_vqa_training]
+max_sequence_tokens = 224
+max_answer_tokens = 12
+max_new_tokens = 12
+train_samples = 500
+validation_samples = 120
+probe_samples = 8
+gradient_accumulation = 4
+learning_rate = 0.0001
+seed = 42
+
+[open_vqa_training.chartqa]
+directory = "datasets/chartqa/phase23"
+adapter = "adapters/chartqa/phase23"
+
+[open_vqa_training.textvqa]
+directory = "datasets/textvqa/phase23"
+adapter = "adapters/textvqa/phase23"
+
+[routing]
+embedding_repo = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+embedding_revision = "e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+embedding_dir = "models/router-embedding"
+embedding_weight = "onnx/model_quint8_avx2.onnx"
+embedding_weight_bytes = 118453870
+examples = "configs/router_examples.json"
+cpu_threads = 2
+embedding_max_tokens = 128
+neighbors = 3
+min_similarity = 0.24
+min_margin = 0.02
+keyword_min_score = 3
+keyword_min_margin = 2
+visual_bonus = 0.015
+choices_bonus = 0.060
+evaluation_seed = 303
+
+[adapter_registry]
+enabled_tasks = ["scienceqa", "chartqa", "textvqa"]

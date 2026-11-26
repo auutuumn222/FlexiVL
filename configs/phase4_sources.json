@@ -1,0 +1,444 @@
+{
+  "scienceqa": [
+    [
+      "s01",
+      "Plant cell structure no text.png",
+      "Which type of cell does this biology diagram depict?",
+      [
+        "Animal cell",
+        "Plant cell",
+        "Bacterial cell"
+      ],
+      "B",
+      "Commons caption identifies a plant cell. The diagram shows a cell wall and a large central vacuole."
+    ],
+    [
+      "s02",
+      "Watercycle-notext.jpg",
+      "Which natural cycle is shown by the arrows between the ocean, clouds and land?",
+      [
+        "The carbon cycle",
+        "The rock cycle",
+        "The water cycle"
+      ],
+      "C",
+      "USGS water-cycle diagram. It depicts water circulating between surface, atmosphere and land."
+    ],
+    [
+      "s03",
+      "Ray Diagram.svg",
+      "What optical effect is shown where the ray crosses the boundary between the two media?",
+      [
+        "Refraction",
+        "Absorption",
+        "Reflection"
+      ],
+      "A",
+      "The Commons author identifies the outgoing ray as refracted."
+    ],
+    [
+      "s04",
+      "Solar eclipse 1999 4.jpg",
+      "Which object covers the bright solar disk in this solar-eclipse photograph?",
+      [
+        "A planet",
+        "The Moon",
+        "A cloud"
+      ],
+      "B",
+      "The photograph is of total solar eclipse. The Moon covers the Sun, leaving its corona visible."
+    ],
+    [
+      "s05",
+      "Mars Hubble.jpg",
+      "Which planet is shown in this telescope photograph?",
+      [
+        "Neptune",
+        "Venus",
+        "Mars"
+      ],
+      "C",
+      "The NASA/ESA Hubble source identifies the pictured planet as Mars."
+    ],
+    [
+      "s06",
+      "Saturn during Equinox.jpg",
+      "Which planet is shown with the prominent ring system in this image?",
+      [
+        "Saturn",
+        "Earth",
+        "Mars"
+      ],
+      "A",
+      "NASA/JPL Cassini photograph. The Commons description identifies Saturn during equinox."
+    ],
+    [
+      "s07",
+      "Monarch Butterfly Danaus plexippus Feeding Down 3008px.jpg",
+      "Which stage of the butterfly life cycle is pictured feeding on the flower?",
+      [
+        "Egg",
+        "Adult",
+        "Pupa"
+      ],
+      "B",
+      "The source depicts an adult monarch butterfly feeding. The wings and exposed proboscis are visible."
+    ],
+    [
+      "s08",
+      "Fossilized ammonite.jpg",
+      "Which organism left the spiral fossil pictured here?",
+      [
+        "Fern",
+        "Trilobite",
+        "Ammonite"
+      ],
+      "C",
+      "The Commons source identifies a fossilized ammonite."
+    ],
+    [
+      "s09",
+      "Schematic diagram of the human eye en.svg",
+      "Which human organ is represented in this cross-section?",
+      [
+        "Eye",
+        "Ear",
+        "Heart"
+      ],
+      "A",
+      "The source identifies a labelled anatomical cross-section of a human eye."
+    ],
+    [
+      "s10",
+      "Earth, Moon, Hubble (28227561702).jpg",
+      "What is the bright round object above the Earth's horizon in this photo?",
+      [
+        "The Sun",
+        "The Moon",
+        "Venus"
+      ],
+      "B",
+      "NASA's caption identifies the bright disk above Earth as the full Moon."
+    ],
+    [
+      "s11",
+      "Circuit diagram – pictorial and schematic.png",
+      "What kind of diagram is shown in the lower half of the electrical illustration?",
+      [
+        "Food web diagram",
+        "Map",
+        "Circuit schematic"
+      ],
+      "C",
+      "The file compares a pictorial representation with a circuit schematic."
+    ],
+    [
+      "s12",
+      "Diagram of a cell.png",
+      "What does this illustration from an anatomy text represent?",
+      [
+        "A cell",
+        "A cross-section of Earth",
+        "An insect wing"
+      ],
+      "A",
+      "The original Gray's Anatomy caption identifies a cell diagram."
+    ],
+    [
+      "s13",
+      "Ammonite Fossil 1.jpg",
+      "Which fossil group does the spiral object in this photograph belong to?",
+      [
+        "Ammonites",
+        "Trilobites",
+        "Fern leaves"
+      ],
+      "A",
+      "The photographer's source identifies the object as an ammonite fossil."
+    ]
+  ],
+  "textvqa": [
+    [
+      "t01",
+      "STOP sign.jpg",
+      "What single word is printed on the red octagonal road sign?",
+      "STOP"
+    ],
+    [
+      "t02",
+      "HKG small exit sign.JPG",
+      "What English word is written on the exit sign?",
+      "EXIT"
+    ],
+    [
+      "t03",
+      "Do Not Enter Sign (18995697308).jpg",
+      "Read the three English words directly below the red DANGER header.",
+      "DO NOT ENTER"
+    ],
+    [
+      "t04",
+      "No smoking sign @ Canary Wharf.jpg",
+      "On the notice, what two words appear between ‘This is a’ and ‘area’?",
+      "NO SMOKING"
+    ],
+    [
+      "t05",
+      "Korean Sign - Maximum Speed Limit 30kph 1.jpg",
+      "What speed-limit number is printed on the circular sign?",
+      "30"
+    ],
+    [
+      "t06",
+      "Welcome to Fabulous Las Vegas sign.jpg",
+      "What city name is written in large letters on the sign?",
+      "LAS VEGAS"
+    ],
+    [
+      "t07",
+      "Hollywood Sign (Zuschnitt).jpg",
+      "What word do the large white hillside letters spell?",
+      "HOLLYWOOD"
+    ],
+    [
+      "t08",
+      "Canon EOS 5D Mark III.jpg",
+      "What brand name is printed above the camera lens?",
+      "Canon"
+    ],
+    [
+      "t09",
+      "Pike Place Market sign.jpg",
+      "What three English words are displayed on the large sign?",
+      "PUBLIC MARKET CENTER"
+    ],
+    [
+      "t10",
+      "London Stansted Airport exit.jpg",
+      "What English words indicate the way out in the photo?",
+      "WAY OUT"
+    ],
+    [
+      "t11",
+      "Korean Sign - Yield 1.jpg",
+      "What English word is written on the triangular sign?",
+      "YIELD"
+    ],
+    [
+      "t12",
+      "Stop sign painted on a road.jpg",
+      "What four-letter word is painted on the road?",
+      "STOP"
+    ],
+    [
+      "t13",
+      "Korean Sign - One Way 1.jpg",
+      "请读出蓝色道路指示牌上的韩文。",
+      "일방통행"
+    ],
+    [
+      "t14",
+      "Welcome to Fabulous Las Vegas sign 2009.jpg",
+      "What state name is printed below the large city name?",
+      "NEVADA"
+    ],
+    [
+      "t15",
+      "US red exit sign.jpg",
+      "What single English word appears in illuminated red letters on the sign?",
+      "EXIT"
+    ],
+    [
+      "t16",
+      "No Parking.JPG",
+      "Read the two English words on the sign that prohibit parking.",
+      "NO PARKING"
+    ],
+    [
+      "t17",
+      "Red-Route-Bus-Stop-Sign.jpg",
+      "What two words in capital letters are printed to the right of the circular symbol?",
+      "RED ROUTE"
+    ]
+  ],
+  "chartqa": [
+    [
+      "c01",
+      "life-expectancy",
+      [
+        "OWID_WRL"
+      ],
+      [
+        1990,
+        2020
+      ],
+      "max_year",
+      "In this world life expectancy line chart, in which year is the value higher, 1990 or 2020?"
+    ],
+    [
+      "c02",
+      "child-mortality",
+      [
+        "OWID_WRL"
+      ],
+      [
+        1990,
+        2020
+      ],
+      "max_year",
+      "根据这张全球儿童死亡率折线图，1990 年和 2020 年相比，哪一年的死亡率更高？只回答年份。"
+    ],
+    [
+      "c03",
+      "population",
+      [
+        "OWID_WRL"
+      ],
+      [
+        1990,
+        2022
+      ],
+      "max_year",
+      "In this world population line chart, which year has the higher population: 1990 or 2022?"
+    ],
+    [
+      "c04",
+      "total-fertility-rate",
+      [
+        "USA",
+        "CHN",
+        "IND"
+      ],
+      [
+        2022
+      ],
+      "max_entity",
+      "Which country has the highest plotted point in the 2022 fertility rate chart?"
+    ],
+    [
+      "c05",
+      "annual-co2-emissions-per-country",
+      [
+        "USA",
+        "CHN",
+        "IND"
+      ],
+      [
+        2022
+      ],
+      "max_entity",
+      "这张 2022 年二氧化碳排放量图表中，哪个国家的排放量最高？"
+    ],
+    [
+      "c06",
+      "share-of-the-population-with-access-to-electricity",
+      [
+        "HTI",
+        "CHN",
+        "IND"
+      ],
+      [
+        2022
+      ],
+      "min_entity",
+      "Which country has the lowest share in this chart of electricity access in 2022?"
+    ],
+    [
+      "c07",
+      "annual-temperature-anomalies",
+      [
+        "USA",
+        "CHN",
+        "IND"
+      ],
+      [
+        2022
+      ],
+      "value_china_tenth",
+      "What is China's 2022 temperature anomaly in this bar chart, to the nearest tenth of a degree Celsius? Give only the number."
+    ],
+    [
+      "c08",
+      "population-growth-rate",
+      [
+        "OWID_WRL"
+      ],
+      [
+        1970,
+        2022
+      ],
+      "max_year",
+      "In this world population growth line chart, was the growth rate higher in 1970 or 2022?"
+    ],
+    [
+      "c09",
+      "renewable-electricity-per-capita",
+      [
+        "USA",
+        "CHN",
+        "IND"
+      ],
+      [
+        2022
+      ],
+      "max_entity",
+      "根据 2022 年人均可再生能源发电量的图表，哪个国家最高？"
+    ],
+    [
+      "c10",
+      "co-emissions-per-capita",
+      [
+        "USA",
+        "CHN",
+        "IND"
+      ],
+      [
+        2022
+      ],
+      "max_entity",
+      "Which country has the highest per-person CO₂ emissions in this 2022 chart?"
+    ],
+    [
+      "c11",
+      "urbanization-over-the-past-500-years",
+      [
+        "USA",
+        "CHN",
+        "IND"
+      ],
+      [
+        2022
+      ],
+      "max_entity",
+      "In the 2022 urban population share chart, which country has the highest share?"
+    ],
+    [
+      "c12",
+      "share-of-the-population-using-the-internet",
+      [
+        "USA",
+        "CHN",
+        "IND"
+      ],
+      [
+        2022
+      ],
+      "max_entity",
+      "What country has the highest percentage of internet users in this 2022 chart?"
+    ],
+    [
+      "c13",
+      "children-per-woman-un",
+      [
+        "USA",
+        "CHN",
+        "IND"
+      ],
+      [
+        2022
+      ],
+      "max_entity",
+      "In the 2022 chart, which country has the highest number of births per woman?"
+    ]
+  ]
+}
